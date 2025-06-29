@@ -1,0 +1,8 @@
+{
+  "name": "Bakery-Shop",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "id": "1ace736c"
+}
